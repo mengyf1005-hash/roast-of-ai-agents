@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `AI agents promised to replace us. So far they've replaced the intern, the intern's confidence, and $40 of API credits per email.`;
+  `AI agents promised to replace us. So far they've replaced the intern, the intern's self-worth, and $40 of API credits per email.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
